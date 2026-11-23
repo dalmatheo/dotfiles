@@ -1,0 +1,10 @@
+{
+  "colors": {
+    "background": "#11111bff",
+    "foreground": "#cdd6f4",
+    "accent": "#89b4fa",
+    "muted": "#313244"
+  },
+  "opacity": { "background": 0.96, "foreground": 1.0 },
+  "metrics": { "border_radius": 12.0, "padding": 8.0, "spacing": 6.0, "bar_height": 36.0 }
+}

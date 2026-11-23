@@ -1,0 +1,13 @@
+{
+    "left": [
+        "workspaces"
+    ],
+    "center": [
+        "clock"
+    ],
+    "right": [
+        "tray",
+        "wifi"
+    ],
+    "week_start": "auto"
+}

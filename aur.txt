@@ -1,0 +1,12 @@
+heroic-games-launcher-bin
+hyprlogin-bin
+lib32-obs-vkcapture
+mongodb-compass-bin
+obs-pipewire-audio-capture-bin
+obs-vkcapture
+paru
+procon2-driver-bin
+pwvucontrol
+teams-for-linux-bin
+vice-clipper
+zen-browser-bin
