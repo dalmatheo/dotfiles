@@ -2,8 +2,6 @@
 -- ### KEYBINDINGS ###
 -- ###################
 
-local smw = require("plugins.split-monitor-workspaces")
-
 local mainMod = "SUPER"
 
 -- Applications
@@ -28,19 +26,39 @@ hl.bind(mainMod .. " + SHIFT + D", hl.dsp.window.close())
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
+local function switch_ws(n)
+    return function()
+        if hl.plugin.hyprsplit then
+            hl.plugin.hyprsplit.workspace(n)
+        else
+            hl.dispatch(hl.dsp.focus({ workspace = tostring(n) }))
+        end
+    end
+end
+
+local function move_ws(n)
+    return function()
+        if hl.plugin.hyprsplit then
+            hl.plugin.hyprsplit.movetoworkspace(n)
+        else
+            hl.dispatch(hl.dsp.window.move({ workspace = tostring(n) }))
+        end
+    end
+end
+
 -- Switch workspaces
-hl.bind(mainMod .. " + ampersand", smw.workspace("1"))
-hl.bind(mainMod .. " + eacute", smw.workspace("2"))
-hl.bind(mainMod .. " + quotedbl", smw.workspace("3"))
-hl.bind(mainMod .. " + apostrophe", smw.workspace("4"))
-hl.bind(mainMod .. " + parenleft", smw.workspace("5"))
+hl.bind(mainMod .. " + ampersand", switch_ws(1))
+hl.bind(mainMod .. " + eacute", switch_ws(2))
+hl.bind(mainMod .. " + quotedbl", switch_ws(3))
+hl.bind(mainMod .. " + apostrophe", switch_ws(4))
+hl.bind(mainMod .. " + parenleft", switch_ws(5))
 
 -- Move window to workspace
-hl.bind(mainMod .. " + SHIFT + ampersand", smw.move_to_workspace("1"))
-hl.bind(mainMod .. " + SHIFT + eacute", smw.move_to_workspace("2"))
-hl.bind(mainMod .. " + SHIFT + quotedbl", smw.move_to_workspace("3"))
-hl.bind(mainMod .. " + SHIFT + apostrophe", smw.move_to_workspace("4"))
-hl.bind(mainMod .. " + SHIFT + parenleft", smw.move_to_workspace("5"))
+hl.bind(mainMod .. " + SHIFT + ampersand", move_ws(1))
+hl.bind(mainMod .. " + SHIFT + eacute", move_ws(2))
+hl.bind(mainMod .. " + SHIFT + quotedbl", move_ws(3))
+hl.bind(mainMod .. " + SHIFT + apostrophe", move_ws(4))
+hl.bind(mainMod .. " + SHIFT + parenleft", move_ws(5))
 
 hl.bind(mainMod .. " + left", hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))

@@ -29,9 +29,8 @@ hl.window_rule({
     size = { 400, 600 }
 })
 
-for i = 1, 5 do
-    hl.workspace_rule({
-        workspace = tostring(i),
-        persistent = true,
-    })
-end
+hl.window_rule({
+    name = "silksong-no-vrr",
+    match = { class = "^(steam_app_1030300|Hollow Knight Silksong)$" },
+    no_vrr = true,
+})
