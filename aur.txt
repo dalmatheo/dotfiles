@@ -1,11 +1,9 @@
 betterbird-bin
-daleph-bar
-daleph-greeter
-daleph-launcher
+daleph
 heroic-games-launcher-bin
+hid-procon2-bin
 lib32-obs-vkcapture
 mongodb-compass-bin
-nemo-preview
 obs-pipewire-audio-capture-bin
 obs-vkcapture
 paru

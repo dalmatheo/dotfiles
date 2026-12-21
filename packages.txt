@@ -4,18 +4,16 @@ ascii
 awww
 base
 base-devel
-bear
 blueman
 btop
 bun
 clang
 cliphist
+cmake
 criterion
 discord
 docker
 docker-compose
-dosfstools
-dotnet-sdk
 efibootmgr
 fastfetch
 firefox
@@ -28,6 +26,7 @@ git-delta
 grub
 hyprland
 hyprlock
+hyprpm
 hyprpolkitagent
 hyprshot
 libappindicator
@@ -36,6 +35,7 @@ linux
 linux-firmware
 linux-headers
 llvm20
+meson
 nemo
 nemo-fileroller
 neovim
@@ -45,6 +45,7 @@ noto-fonts-extra
 npm
 nvidia-open
 obs-studio
+oo7
 pipewire-alsa
 prismlauncher
 protontricks
